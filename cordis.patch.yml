@@ -1,0 +1,3 @@
+- insert:
+    - id: enter-to-allow
+      name: '@local/enter-to-allow'

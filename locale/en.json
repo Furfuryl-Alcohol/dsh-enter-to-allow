@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Enter approval safety layer",
+    "description": "Press Enter directly on a DSH approval: normal requests get a cancellable countdown, high-impact tools require holding Enter, and each decision leaves a local receipt. Tune both durations and the high-impact tool list. Does not enable auto-allow."
+  }
+}
